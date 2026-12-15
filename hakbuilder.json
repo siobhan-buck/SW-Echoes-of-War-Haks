@@ -503,6 +503,16 @@
       "CompileModels": false
     },
     {
+      "Name": "sw_t_k2court",
+      "Path": "./sw_t_k2court/",
+      "CompileModels": false
+    },
+    {
+      "Name": "sw_t_k2vsc",
+      "Path": "./sw_t_k2vsc/",
+      "CompileModels": false
+    },
+    {
       "Name": "sw_t_cepcityex",
       "Path": "./sw_t_cepcityex/",
       "CompileModels": false

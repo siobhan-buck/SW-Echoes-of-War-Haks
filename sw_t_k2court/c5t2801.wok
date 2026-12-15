@@ -1,0 +1,14 @@
+beginwalkmeshgeom c5t2801
+node aabb c5t2801_wg
+  parent c5t2801
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -3.78180  5.00000 -0.00260
+    -5.00000  5.00000  0.15530
+    -5.00000  4.15260  0.26030
+  faces 1
+    0 1 2 0  0 0 0 19
+  aabb -5 4.1526 -0.0026 -3.7818 5 0.2603 0
+endnode
+endwalkmeshgeom c5t2801

@@ -1,0 +1,14 @@
+beginwalkmeshgeom c5t0212
+node aabb c5t0212_wg
+  parent c5t0212
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000 0.00000
+    -4.50000 -5.00000 0.00000
+    -5.00000 -4.50000 0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5.0000 -5.0000 0.0000 -4.5000 -4.5000 0.0000 0
+endnode
+endwalkmeshgeom c5t0212

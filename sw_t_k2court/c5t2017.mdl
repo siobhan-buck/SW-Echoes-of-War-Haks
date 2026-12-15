@@ -1,0 +1,87 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t2017
+setsupermodel c5t2017 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t2017
+node dummy c5t2017
+  parent null
+endnode
+node trimesh c5t2017_m00
+  parent c5t2017
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 6
+    -5.00000 -4.70480  12.48220
+    -4.52300 -4.04100  12.28990
+    -5.00000 -3.68170  12.28990
+    -4.56970 -5.00000  12.40640
+    -3.25070 -5.00000  12.28990
+    -5.00000 -5.00000  12.51450
+  tverts 6
+     6.3237  5.0890  0
+     6.3767  5.1628  0
+     6.3237  5.2027  0
+     6.3715  5.0562  0
+     6.5180  5.0562  0
+     6.3237  5.0562  0
+  faces 4
+    0 1 2 1  0 1 2 0
+    3 4 1 1  3 4 1 0
+    0 3 1 2  0 3 1 0
+    0 5 3 1  0 5 3 0
+endnode
+node aabb c5t2017_wg
+  parent c5t2017
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t2017ml1
+  parent c5t2017
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t2017ml2
+  parent c5t2017
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t2017
+donemodel c5t2017

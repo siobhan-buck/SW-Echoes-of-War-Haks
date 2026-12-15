@@ -1,0 +1,64 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t1500
+setsupermodel c5t1500 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t1500
+node dummy c5t1500
+  parent null
+endnode
+node aabb c5t1500_wg
+  parent c5t1500
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 6
+    -1.99130  5.00000  8.28900
+    -2.44900  5.00000  8.28450
+    -2.39100  3.91100  8.18570
+    -5.00000  4.99480  8.50910
+    -5.00000  5.00000  8.50950
+     0.58430  5.00000  8.78570
+  faces 4
+    0 1 2 0  0 0 0 3
+    3 1 4 0  0 0 0 3
+    2 5 0 0  0 0 0 3
+    3 2 1 0  0 0 0 3
+  aabb -5.00000  3.91100  8.18570   0.58430  5.00000  8.78570  -1
+       -5.00000  3.91100  8.18570  -2.39100  5.00000  8.50950  -1
+       -5.00000  4.99480  8.28450  -2.44900  5.00000  8.50950   1
+       -5.00000  3.91100  8.18570  -2.39100  5.00000  8.50910   3
+       -2.44900  3.91100  8.18570   0.58430  5.00000  8.78570  -1
+       -2.44900  3.91100  8.18570  -1.99130  5.00000  8.28900   0
+       -2.39100  3.91100  8.18570   0.58430  5.00000  8.78570   2
+endnode
+node light c5t1500ml1
+  parent c5t1500
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t1500ml2
+  parent c5t1500
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t1500
+donemodel c5t1500

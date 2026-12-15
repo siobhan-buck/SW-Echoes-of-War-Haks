@@ -32095,3 +32095,9 @@
 32191    "[SWLOR] Covered Entrance - Open"                                                                                                                                                                                      ****        sw_openarc              ****          ****            ****            ****            ****            1             0          ****                 ****              1
 32192    "[SWLOR] Building, HNN News"                                                                                                                                                                                    ****        swc_news_bldg_01       ****          ****            ****            ****            13              1             0          ****                 ****              1
 32193 "Companion Pistol Muzzle" **** tp_muzzle **** **** **** **** **** 0 0 **** **** 0
+32194 "Forest Block A" **** c5v_blk01 **** **** **** **** 13 1 0 **** **** 1
+32195 "Forest Block B" **** c5v_blk02 **** **** **** **** 13 1 0 **** **** 1
+32196 "Forest Block C" **** c5v_blk03 **** **** **** **** 13 1 0 **** **** 1
+32197 "Forest Block D" **** c5v_blk04 **** **** **** **** 13 1 0 **** **** 1
+32198 "Jedi Hall" **** c5v_hall **** **** **** **** 13 1 0 **** **** 1
+32199 "Jedi Hall Door" **** c5v_door **** **** **** **** 13 1 0 **** **** 1

@@ -1,0 +1,118 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t0421
+setsupermodel c5t0421 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t0421
+node dummy c5t0421
+  parent null
+endnode
+node trimesh c5t0421_m01
+  parent c5t0421
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 16
+    -5.00000  3.10890  5.12270
+    -5.00000 -0.76590  5.93040
+    -1.39500 -0.65200  6.36990
+    -1.16110 -5.00000  7.03390
+    -5.00000 -2.27270  6.15020
+    -1.28540 -5.00000  7.01820
+    -0.95960 -5.00000  7.04240
+     5.00000 -5.00000  7.07350
+     5.00000 -2.11770  6.85770
+     5.00000 -0.57780  6.62600
+    -1.69830  5.00000  4.49550
+     5.00000  1.37900  5.98160
+    -1.15510  5.00000  4.51930
+    -5.00000 -5.00000  6.51850
+     5.00000  5.00000  5.16080
+    -5.00000  5.00000  4.49550
+  tverts 16
+    -11.4540  10.4017  0
+    -11.4541  9.9712  0
+    -11.0535  9.9838  0
+    -11.4541  9.8037  0
+    -11.0414  9.5007  0
+    -11.0052  9.5007  0
+    -10.3430  9.5007  0
+    -10.3430  9.8210  0
+    -10.3430  9.9921  0
+    -10.3429  10.2095  0
+    -11.0268  10.6118  0
+    -11.4541  9.5007  0
+    -10.3429  10.6118  0
+    -11.0871  10.6118  0
+    -11.0276  9.5007  0
+    -11.4540  10.6118  0
+  faces 15
+     0  1  2 1   0  1  2 0
+     2  4  5 1   2  3  4 0
+     6  7  8 1   5  6  7 0
+     8  9  2 1   7  8  2 0
+     2 11 12 1   2  9 10 0
+     4 13  5 2   3 11  4 0
+    11 14 12 2   9 12 10 0
+    10  0  2 2  13  0  2 0
+     5  3  2 2   4 14  2 0
+     2  1  4 2   2  1  3 0
+     3  6  2 1  14  5  2 0
+     6  8  2 2   5  7  2 0
+    12 10  2 4  10 13  2 0
+     2  9 11 2   2  8  9 0
+    10 15  0 1  13 15  0 0
+endnode
+node aabb c5t0421_wg
+  parent c5t0421
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t0421ml1
+  parent c5t0421
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t0421ml2
+  parent c5t0421
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t0421
+donemodel c5t0421
