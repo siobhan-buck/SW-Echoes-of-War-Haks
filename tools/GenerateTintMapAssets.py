@@ -51,7 +51,7 @@ PALETTE_TEXTURE = REPOSITORY_ROOT / "sw_item" / "plt_palette.tga"
 # Entire atlas, including its bottom-origin RGBA descriptor, unused rows and the
 # RGB swatch lookup rows (palette_swatch_lookup). Native palette rows are
 # verified against installed pal_*01 resources by TestTintShaderMaterials.py.
-PALETTE_SHA256 = "eb544a052e8f3136fc0dd1f26f548a822963df1cc668cc5bad559828c0d099b8"
+PALETTE_SHA256 = "6abe84ac594fbdcc73bcec4393a6099875787a56e7c3b3af6284286eeffa5bc8"
 PALETTE_TXI = REPOSITORY_ROOT / "sw_item" / "plt_palette.txi"
 TINT_SHADER = REPOSITORY_ROOT / "sw_shader" / "fs_plt_tinter.shd"
 TINT_MAPPED_SHADER = REPOSITORY_ROOT / "sw_shader" / "fs_plt_tinter_nm.shd"
@@ -69,6 +69,9 @@ TINT_MAPPED_FRAGMENT_SHADER = "fs_plt_tinter_nm"
 TINT_HAIR_MAPPED_FRAGMENT_SHADER = "fs_plt_hair_nm"
 # Restore native color filtering only for reported dye edge regressions.
 SMOOTH_TINT_MATERIALS = frozenset({"helm_053", "helm_287", "pfh0_neck267", "pmh0_neck267"})
+ARMORED_SHIRT_MATERIALS = frozenset(
+    f"p{gender}h0_chest{style}" for gender in ("m", "f") for style in (154, 155, 156, 157)
+)
 # Republic Trooper and Havoc specular/roughness maps replace the palette's metal
 # reflectance, so dyed metal renders as a pale, nonmetallic sheen. Unbind them and
 # keep the normal and illumination maps; the palette then drives metal like every
@@ -177,6 +180,11 @@ PALETTE_LOOKUP_GROUPS = (
     (352, (528,)),      # metal 1, metal 2
     (704, (880, 1056)),  # cloth, leather, tattoo
 )
+# Palette rows custom RGB never borrows. Color 175 of every native palette (the rust
+# swatch) interleaves two ramps, so its shade alternates between them at every step;
+# a custom color shaded with it took on that rusted texture (bug report 2026-12).
+# Custom colors are flat; the swatch itself is still a preset.
+PALETTE_TEXTURED_COLORS = frozenset({175})
 TINT_ROW_PARAMETERS = (
     ("rowSkin", 0),
     ("rowHair", 176),
@@ -1721,13 +1729,13 @@ def material_profile_signature(source: str, profile: tuple[str, list[str]] | Non
         # Unbinding palette specular maps must not rename scoped aliases either.
         text = tint_material_text(mtr_path(source), source, "mask", 1, 1, source, profile,
                                   keep_palette_specular_maps=True)
-        # Edge filtering is a per-source opt-in; it must not rename scoped aliases.
-        # Neither may the ProgFX coat binding that every material shares.
+        # Per-material rendering options and the shared ProgFX coat must not rename scoped aliases.
         _PROFILE_SIGNATURES[key] = tuple(sorted(
             (directive, " ".join(line.split()).lower())
             for line in text.splitlines()
             if (directive := mtr_directive_key(line)) is not None
-            and directive != ("parameter", "float", "smoothtintedges")
+            and directive not in {("parameter", "float", "smoothtintedges"),
+                                  ("parameter", "float", "restoreleather2shadows")}
             and directive not in PROGFX_COAT_DIRECTIVES
             and not re.match(r"^\s*texture\d+\s+null\s*$", line, re.IGNORECASE)
         ))
@@ -2511,7 +2519,7 @@ def tint_material_text(
     )
     replaced = re.compile(
         r"^\s*(?:customshaderFS|texture0|texture7|texture8|texture9|texture10|"
-        r"parameter\s+(?:float|int)\s+(?:tintMapWidth|tintMapHeight|smoothTintEdges|useTexture1Alpha|useTexture9Alpha|useNativePalette|useAuthoredDiffuse|progFxCoat|"
+        r"parameter\s+(?:float|int)\s+(?:tintMapWidth|tintMapHeight|smoothTintEdges|restoreLeather2Shadows|useTexture1Alpha|useTexture9Alpha|useNativePalette|useAuthoredDiffuse|progFxCoat|"
         + tint_row_parameter_pattern
         + "|"
         + tint_color_parameter_pattern
@@ -2566,6 +2574,8 @@ def tint_material_text(
         lines.append("parameter float useAuthoredDiffuse 1.0")
     if smooth_edges:
         lines.append("parameter float smoothTintEdges 1.0")
+    if material.lower() in ARMORED_SHIRT_MATERIALS:
+        lines.append("parameter float restoreLeather2Shadows 1.0")
     if uses_texture1_alpha:
         lines.append("parameter float useTexture1Alpha 1.0")
     if texture9_alpha:
@@ -3692,7 +3702,9 @@ def palette_swatch_lookup(pixels: np.ndarray) -> np.ndarray:
     finds itself; about 0.2% of other colors find a swatch a few levels farther
     than the true nearest. Equal midtones keep only their lowest color ID, matching the
     editor's closest-swatch lookup, so the duplicate black row 61 with full
-    reflection is never selected.
+    reflection is never selected. The textured rows (PALETTE_TEXTURED_COLORS)
+    are never candidates: a color at the rust swatch's midtone takes the next
+    nearest swatch's smooth row.
     """
     levels = PALETTE_LOOKUP_LEVELS
     steps = np.arange(levels, dtype=np.float64)
@@ -3704,6 +3716,8 @@ def palette_swatch_lookup(pixels: np.ndarray) -> np.ndarray:
         seen: set[tuple[float, ...]] = set()
         for color in range(176):
             key = tuple(swatches[color])
+            if color in PALETTE_TEXTURED_COLORS:
+                continue
             if key not in seen:
                 seen.add(key)
                 unique.append(color)
