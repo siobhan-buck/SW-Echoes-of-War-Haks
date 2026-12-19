@@ -1,0 +1,14 @@
+beginwalkmeshgeom s2tblank
+node aabb s2tblank_wg
+  parent s2tblank
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -0.50000 -0.50000  0.00000
+     0.50000 -0.50000  0.00000
+     0.00000  0.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb -0.5 -0.5 0 0.5 0.5 0 0
+endnode
+endwalkmeshgeom s2tblank

@@ -1,0 +1,87 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t2000
+setsupermodel c5t2000 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t2000
+node dummy c5t2000
+  parent null
+endnode
+node trimesh c5t2000_m00
+  parent c5t2000
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 6
+    -2.57040  5.00000  8.29340
+    -2.49700  1.49120  8.44870
+     1.09820  5.00000  8.22090
+     5.00000  2.08500  7.97110
+     5.00000  4.97480  8.01870
+     5.00000  5.00000  8.01840
+  tverts 6
+     6.5937 -12.7215  0
+     6.6018 -13.1114  0
+     7.0013 -12.7215  0
+     7.4348 -13.0454  0
+     7.4348 -12.7243  0
+     7.4348 -12.7215  0
+  faces 4
+    0 1 2 1  0 1 2 0
+    1 3 4 1  1 3 4 0
+    4 2 1 2  4 2 1 0
+    4 5 2 1  4 5 2 0
+endnode
+node aabb c5t2000_wg
+  parent c5t2000
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t2000ml1
+  parent c5t2000
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t2000ml2
+  parent c5t2000
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t2000
+donemodel c5t2000

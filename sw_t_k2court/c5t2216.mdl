@@ -1,0 +1,90 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t2216
+setsupermodel c5t2216 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t2216
+node dummy c5t2216
+  parent null
+endnode
+node trimesh c5t2216_m00
+  parent c5t2216
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 7
+     5.00000 -3.57240  10.47770
+     5.00000 -1.41060  10.33460
+     1.18300 -1.17200  9.74870
+     0.53910 -5.00000  10.19810
+    -5.00000 -1.75200  10.04910
+    -5.00000 -5.00000  10.40960
+     5.00000 -5.00000  10.67080
+  tverts 7
+     9.6570  4.1037  0
+     9.6570  4.3439  0
+     9.2329  4.3704  0
+     9.1614  3.9451  0
+     8.5459  4.3060  0
+     8.5459  3.9451  0
+     9.6570  3.9451  0
+  faces 5
+    0 1 2 1  0 1 2 0
+    3 4 5 1  3 4 5 0
+    3 0 2 2  3 0 2 0
+    3 2 4 4  3 2 4 0
+    3 6 0 1  3 6 0 0
+endnode
+node aabb c5t2216_wg
+  parent c5t2216
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t2216ml1
+  parent c5t2216
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t2216ml2
+  parent c5t2216
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t2216
+donemodel c5t2216

@@ -1,0 +1,14 @@
+beginwalkmeshgeom c5t2402
+node aabb c5t2402_wg
+  parent c5t2402
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -4.77040  5.00000  5.45560
+    -5.00000  5.00000  5.43580
+    -5.00000  4.44250  5.37360
+  faces 1
+    0 1 2 0  0 0 0 3
+  aabb -5 4.4425 5.3736 -4.7704 5 5.4556 0
+endnode
+endwalkmeshgeom c5t2402

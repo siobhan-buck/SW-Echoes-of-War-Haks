@@ -1,0 +1,125 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t2615
+setsupermodel c5t2615 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t2615
+node dummy c5t2615
+  parent null
+endnode
+node trimesh c5t2615_m00
+  parent c5t2615
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 19
+    -4.49330 -5.00000  9.13120
+    -4.19760 -5.00000  9.08980
+    -4.33600 -4.72100  9.07470
+    -5.00000 -5.00000  12.66190
+    -4.00010 -5.00000  12.69020
+    -3.93600 -3.11000  13.45320
+    -5.00000 -3.94490  13.08680
+     1.39040 -5.00000  11.62020
+    -5.00000 -2.91580  13.44230
+    -5.00000  0.46040  13.44660
+     5.00000  5.00000  10.85700
+    -5.00000  5.00000  13.13050
+     5.00000  3.80380  10.94020
+     2.20100 -5.00000  11.39750
+     5.00000 -5.00000  10.91720
+     5.00000 -3.38800  10.94390
+     1.99860 -5.00000  11.42290
+     5.00000  0.00980  10.72870
+    -4.86800 -5.00000  9.13600
+  tverts 19
+    -2.7554  4.2470  0
+    -2.7226  4.2470  0
+    -2.7379  4.2780  0
+     13.1015  2.8340  0
+     12.9904  2.9513  0
+     12.9904  2.8340  0
+     13.7005  2.8340  0
+     13.1086  3.0440  0
+     12.9904  3.0656  0
+     12.9904  3.4407  0
+     14.1015  3.8122  0
+     13.7905  2.8340  0
+     14.1015  2.8340  0
+     14.1015  3.0131  0
+     13.7680  2.8340  0
+     14.1015  3.3907  0
+    -2.7970  4.2470  0
+     14.1015  3.9451  0
+     12.9903  3.9451  0
+  faces 16
+     0  1  2 1   0  1  2 0
+     4  6  3 1   3  4  5 0
+     7  5  4 1   6  7  3 0
+     8  5  9 1   8  7  9 0
+     9  5 12 2   9  7 10 0
+     5  8  6 2   7  8  4 0
+    13 14 15 1  11 12 13 0
+     7 16 17 1   6 14 15 0
+    17 13 15 2  15 11 13 0
+     2 18  0 2   2 16  0 0
+     4  5  6 4   3  7  4 0
+    12 10 11 1  10 17 18 0
+    11  9 12 4  18  9 10 0
+    12  5 17 1  10  7 15 0
+     5  7 17 2   7  6 15 0
+    17 16 13 4  15 14 11 0
+endnode
+node aabb c5t2615_wg
+  parent c5t2615
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t2615ml1
+  parent c5t2615
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t2615ml2
+  parent c5t2615
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t2615
+donemodel c5t2615

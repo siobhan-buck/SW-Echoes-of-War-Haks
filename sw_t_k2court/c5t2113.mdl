@@ -1,0 +1,99 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t2113
+setsupermodel c5t2113 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t2113
+node dummy c5t2113
+  parent null
+endnode
+node trimesh c5t2113_m00
+  parent c5t2113
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 10
+    -3.38720 -5.00000  8.27600
+    -5.00000 -3.50390  7.94330
+    -5.00000 -5.00000  8.13190
+    -5.00000  5.00000  7.12430
+    -5.00000  0.03050  7.39800
+     4.15770  5.00000  7.21000
+     3.47260 -5.00000  7.22400
+    -5.00000 -2.09750  7.39800
+     5.00000 -5.00000  7.19270
+     5.00000  5.00000  7.19270
+  tverts 10
+     7.6140  0.6118  0
+     7.4348  0.7781  0
+     7.4348  0.6118  0
+     7.4348  1.7229  0
+     7.4348  1.1708  0
+     8.4523  1.7230  0
+     7.4348  0.9343  0
+     8.3762  0.6118  0
+     8.5459  0.6118  0
+     8.5459  1.7230  0
+  faces 8
+     0  1  2 1   0  1  2 0
+     3  4  5 1   3  4  5 0
+     0  7  1 2   0  6  1 0
+     4  7  6 1   4  6  7 0
+     0  6  7 4   0  7  6 0
+     6  8  5 1   7  8  5 0
+     8  9  5 2   8  9  5 0
+     5  4  6 2   5  4  7 0
+endnode
+node aabb c5t2113_wg
+  parent c5t2113
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t2113ml1
+  parent c5t2113
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t2113ml2
+  parent c5t2113
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t2113
+donemodel c5t2113

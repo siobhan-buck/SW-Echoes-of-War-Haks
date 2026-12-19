@@ -1,0 +1,90 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t0022
+setsupermodel c5t0022 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t0022
+node dummy c5t0022
+  parent null
+endnode
+node trimesh c5t0022_m00
+  parent c5t0022
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 7
+     0.19750 -5.00000  4.49570
+     0.52010 -5.00000  4.48240
+     0.50630 -4.67000  4.38600
+    -5.49970 -4.67000  4.38600
+    -5.48900 -5.00000  4.49570
+     5.00000 -4.67000  4.38600
+     5.00000 -5.00000  4.48240
+  tverts 7
+    -15.3210  10.6118  0
+    -15.2852  10.6118  0
+    -15.2867  10.6485  0
+    -15.9540  10.6485  0
+    -14.7874  10.6485  0
+    -14.7874  10.6118  0
+    -15.9528  10.6118  0
+  faces 5
+    0 1 2 1  0 1 2 0
+    3 0 2 2  3 0 2 0
+    5 1 6 1  4 1 5 0
+    3 4 0 1  3 6 0 0
+    5 2 1 2  4 2 1 0
+endnode
+node aabb c5t0022_wg
+  parent c5t0022
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t0022ml1
+  parent c5t0022
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t0022ml2
+  parent c5t0022
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t0022
+donemodel c5t0022

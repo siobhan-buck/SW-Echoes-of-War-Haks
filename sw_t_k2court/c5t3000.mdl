@@ -1,0 +1,87 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t3000
+setsupermodel c5t3000 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t3000
+node dummy c5t3000
+  parent null
+endnode
+node trimesh c5t3000_m00
+  parent c5t3000
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 6
+     3.21690  5.00000  0.60780
+    -5.00000  5.00000  1.93990
+    -5.00000  0.85260  0.73440
+    -5.00000 -2.26470  0.77990
+     5.00000 -2.26470  0.69960
+     5.00000  5.00000  0.59350
+  tverts 6
+     18.3478 -12.7215  0
+     17.4348 -12.7215  0
+     17.4348 -13.1823  0
+     18.5459 -13.5287  0
+     17.4348 -13.5287  0
+     18.5459 -12.7215  0
+  faces 4
+    0 1 2 1  0 1 2 0
+    4 0 2 2  3 0 2 0
+    2 3 4 1  2 4 3 0
+    4 5 0 1  3 5 0 0
+endnode
+node aabb c5t3000_wg
+  parent c5t3000
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t3000ml1
+  parent c5t3000
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t3000ml2
+  parent c5t3000
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t3000
+donemodel c5t3000

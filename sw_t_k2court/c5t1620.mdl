@@ -1,0 +1,84 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t1620
+setsupermodel c5t1620 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t1620
+node dummy c5t1620
+  parent null
+endnode
+node trimesh c5t1620_m00
+  parent c5t1620
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 5
+     1.72780 -5.00000  10.08430
+     2.45700 -3.95200  9.74870
+    -5.00000  3.40980  9.74870
+    -5.00000 -5.00000  11.34490
+     3.51860 -5.00000  9.74870
+  tverts 5
+     2.7078  8.5061  0
+     1.8793  8.3896  0
+     2.6268  8.3896  0
+     2.8258  8.3896  0
+     1.8793  9.3240  0
+  faces 3
+    1 3 0 1  0 1 2 0
+    4 1 0 2  3 0 2 0
+    1 2 3 2  0 4 1 0
+endnode
+node aabb c5t1620_wg
+  parent c5t1620
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t1620ml1
+  parent c5t1620
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t1620ml2
+  parent c5t1620
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t1620
+donemodel c5t1620

@@ -1,0 +1,14 @@
+beginwalkmeshgeom c5t1022
+node aabb c5t1022_wg
+  parent c5t1022
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+     3.70160 -5.00000  7.40620
+     3.77500 -1.78200  7.01240
+    -3.26400 -5.00000  7.01880
+  faces 1
+    0 1 2 0  0 0 0 3
+  aabb -3.264 -5 7.0124 3.775 -1.782 7.4062 0
+endnode
+endwalkmeshgeom c5t1022

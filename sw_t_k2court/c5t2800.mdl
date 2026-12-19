@@ -1,0 +1,87 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t2800
+setsupermodel c5t2800 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t2800
+node dummy c5t2800
+  parent null
+endnode
+node trimesh c5t2800_m00
+  parent c5t2800
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 6
+    -5.00000  5.00000  1.37640
+    -5.00000 -2.26470  1.94610
+     5.00000 -2.26470  1.13830
+     5.00000  0.59510  0.91410
+    -0.89020  5.00000  1.04440
+     5.00000  5.00000  2.19450
+  tverts 6
+     15.2126 -13.5287  0
+     16.3237 -13.2109  0
+     15.6693 -12.7215  0
+     16.3237 -12.7215  0
+     15.2126 -12.7215  0
+     16.3237 -13.5287  0
+  faces 4
+    1 3 4 1  0 1 2 0
+    3 5 4 2  1 3 2 0
+    4 0 1 2  2 4 0 0
+    1 2 3 2  0 5 1 0
+endnode
+node aabb c5t2800_wg
+  parent c5t2800
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t2800ml1
+  parent c5t2800
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t2800ml2
+  parent c5t2800
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t2800
+donemodel c5t2800

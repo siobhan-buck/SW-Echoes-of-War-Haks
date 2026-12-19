@@ -1,0 +1,24 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy sublevel_610dan_tiles.blend
+newmodel c5tblank
+setsupermodel c5tblank null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5tblank
+node dummy c5tblank
+  parent null
+endnode
+node aabb c5tblank_wg
+  parent c5tblank
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -0.50000 -0.50000  0.00000
+     0.50000 -0.50000  0.00000
+     0.00000  0.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb -0.50000 -0.50000  0.00000   0.50000  0.50000  0.00000   0
+endnode
+endmodelgeom c5tblank
+donemodel c5tblank

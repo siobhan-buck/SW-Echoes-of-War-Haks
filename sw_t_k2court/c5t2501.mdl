@@ -1,0 +1,103 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t2501
+setsupermodel c5t2501 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t2501
+node dummy c5t2501
+  parent null
+endnode
+node trimesh c5t2501_m00
+  parent c5t2501
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 11
+     5.00000  5.00000  7.05340
+     3.79720  5.00000  6.70570
+     3.26200  1.02350  7.73890
+     5.00000  4.63000  7.16390
+    -3.06270 -5.00000  6.17300
+     3.63390 -5.00000  7.23470
+     5.00000  1.04320  7.73420
+     5.00000 -5.00000  7.22970
+    -5.00000  2.88730  6.53620
+    -5.00000 -5.00000  5.85320
+    -5.00000  5.00000  5.96320
+  tverts 11
+     12.8567 -11.6104  0
+     12.9904 -11.6515  0
+     12.9904 -11.6104  0
+     12.0945 -12.7215  0
+     12.8386 -12.7215  0
+     12.7973 -12.0522  0
+     12.9904 -12.0500  0
+     11.8793 -11.8452  0
+     11.8792 -11.6104  0
+     12.9904 -12.7215  0
+     11.8793 -12.7215  0
+  faces 10
+     1  3  0 1   0  1  2 0
+     4  5  2 1   3  4  5 0
+     2  6  3 1   5  6  1 0
+     5  6  2 2   4  6  5 0
+     8  4  2 2   7  3  5 0
+     8  1 10 1   7  0  8 0
+     1  2  3 2   0  5  1 0
+     5  7  6 1   4  9  6 0
+     8  9  4 1   7 10  3 0
+     8  2  1 4   7  5  0 0
+endnode
+node aabb c5t2501_wg
+  parent c5t2501
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t2501ml1
+  parent c5t2501
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t2501ml2
+  parent c5t2501
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t2501
+donemodel c5t2501

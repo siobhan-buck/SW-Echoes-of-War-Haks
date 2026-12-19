@@ -1,0 +1,90 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t0001
+setsupermodel c5t0001 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t0001
+node dummy c5t0001
+  parent null
+endnode
+node trimesh c5t0001_m00
+  parent c5t0001
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 7
+    -4.83710  5.00000  4.47290
+    -4.83710  3.93880  4.07760
+     4.12230  3.93880  4.07690
+     3.15670  5.00000  4.47220
+     4.12230  5.00000  4.22330
+     5.00000  4.11430  3.85980
+     5.00000  5.00000  3.98200
+  tverts 7
+    -2.5715 -10.6955  0
+    -1.5723 -10.5629  0
+    -2.5715 -10.5629  0
+    -1.4516 -10.5629  0
+    -1.3419 -10.6737  0
+    -1.3419 -10.5629  0
+    -1.4516 -10.6956  0
+  faces 5
+    1 3 0 1  0 1 2 0
+    4 5 6 1  3 4 5 0
+    2 4 3 1  6 3 1 0
+    1 2 3 2  0 6 1 0
+    4 2 5 2  3 6 4 0
+endnode
+node aabb c5t0001_wg
+  parent c5t0001
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t0001ml1
+  parent c5t0001
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t0001ml2
+  parent c5t0001
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t0001
+donemodel c5t0001

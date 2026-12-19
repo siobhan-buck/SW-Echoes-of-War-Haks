@@ -1,0 +1,174 @@
+# NeverBlender 4.1.0|Blender 4.5.3 LTS|2026-11-28
+filedependancy courtyard_605dan.blend
+newmodel c5t0009
+setsupermodel c5t0009 null
+classification TILE
+setanimationscale 1.0
+beginmodelgeom c5t0009
+node dummy c5t0009
+  parent null
+endnode
+node trimesh c5t0009_m00
+  parent c5t0009
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap wtf_2_grnd1
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 9
+     5.00000  0.58490  4.70290
+     5.00000  4.35910  5.09790
+    -1.37520  3.37600  5.09790
+     0.96730 -4.20400  2.43840
+    -9.15470  4.58700  5.39420
+     1.08260 -5.00000  2.68340
+    -12.77820 -5.00000  4.26960
+     5.00000 -3.75960  3.03640
+     5.00000 -5.00000  3.38580
+  tverts 9
+    -1.3419 -1.1148  0
+    -1.3419 -0.6430  0
+    -2.1388 -0.7658  0
+    -1.8460 -1.7134  0
+    -3.1113 -0.6145  0
+    -1.8316 -1.8129  0
+    -3.5642 -1.8129  0
+    -1.3419 -1.6579  0
+    -1.3419 -1.8129  0
+  faces 7
+    0 1 2 1  0 1 2 0
+    3 2 4 1  3 2 4 0
+    5 3 6 1  5 3 6 0
+    3 0 2 2  3 0 2 0
+    7 5 8 1  7 5 8 0
+    3 7 0 1  3 7 0 0
+    7 3 5 2  7 3 5 0
+endnode
+node trimesh c5t0009_m01
+  parent c5t0009
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap c5_dan_new2
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 8
+     0.71020  5.00000  7.76210
+    -4.49230  5.00000  7.76210
+    -4.70840  2.90307  4.46356
+     4.80020  5.00000  6.61600
+     1.39140  5.00000  7.76210
+    1.61678  2.90075  4.46560
+     5.00000  3.66550  4.43800
+     5.00000  5.00000  6.54890
+  tverts 8
+     8.1417 -6.8653  0
+     7.3388 -6.8653  0
+     7.3388 -7.3337  0
+     8.7649 -7.0268  0
+     8.2388 -6.8653  0
+     8.2388 -7.3337  0
+     8.7330 -7.3337  0
+     8.7921 -7.0362  0
+  faces 6
+    0 1 2 1  0 1 2 0
+    3 4 5 1  3 4 5 0
+    6 3 5 2  6 3 5 0
+    5 0 2 2  5 0 2 0
+    6 7 3 1  6 7 3 0
+    5 4 0 4  5 4 0 0
+endnode
+node trimesh c5t0009_m02
+  parent c5t0009
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  wirecolor 1.00 1.00 1.00
+  bitmap c5_dan_wall03
+  shininess 1
+  ambient 1.00 1.00 1.00
+  diffuse 1.00 1.00 1.00
+  specular 0.00 0.00 0.00
+  selfillumcolor 0.00 0.00 0.00
+  render 1
+  shadow 0
+  tilefade 0
+  rotatetexture 0
+  verts 8
+     0.47110  5.00000  7.69740
+    -4.33600  5.00000  7.74870
+    -4.70790  2.94450  4.43800
+     1.60790  2.94450  4.43800
+     1.54530  5.00000  7.69740
+     4.69610  5.00000  6.60810
+     5.00000  3.66550  4.43800
+     5.00000  5.00000  6.50790
+  tverts 8
+     7.3808  0.0945  0
+     7.0198  0.0989  0
+     7.0082 -0.1856  0
+     7.4434 -0.1856  0
+     7.4548  0.0945  0
+     7.6910  0.0009  0
+     7.6819 -0.1856  0
+     7.7109 -0.0077  0
+  faces 2
+    0 3 4 1  0 3 4 0
+    5 6 7 1  5 6 7 0
+endnode
+node aabb c5t0009_wg
+  parent c5t0009
+  position  0.00000  0.00000  0.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  verts 3
+    -5.00000 -5.00000  0.00000
+    -4.50000 -5.00000  0.00000
+    -5.00000 -4.50000  0.00000
+  faces 1
+    0 1 2 0  0 0 0 7
+  aabb  -5 -5 0 -4.5 -4.5 0 0
+endnode
+node light c5t0009ml1
+  parent c5t0009
+  position  0.00000  0.00000  7.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+node light c5t0009ml2
+  parent c5t0009
+  position  0.00000  0.00000  8.00000
+  orientation  0.00000  1.00000  0.00000  0.00000
+  ambientonly 0
+  ndynamictype 1
+  affectdynamic 1
+  shadow 1
+  lightpriority 5
+  fadingLight 1
+  radius 14.0
+  multiplier 10.0
+  color 1.00 1.00 1.00
+endnode
+endmodelgeom c5t0009
+donemodel c5t0009
